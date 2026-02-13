@@ -1,0 +1,9 @@
+ALLOWED_ETHEREUM_ADDRESSES="0x000...dead"
+ALLOWED_GOOGLE_USERS="user1@gmail.com,user2@gmail.com"
+ENV=production
+GITHUB_CLIENT_ID=shortpublicstring
+GITHUB_CLIENT_SECRET=longerprivatestring
+GOOGLE_CLIENT_ID=nnnnnnnnnnnn-shortprivatestring.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=mediumprivatestring
+JWT_SECRET=secret-for-signing-jwt-key
+SECRET=this is a secret

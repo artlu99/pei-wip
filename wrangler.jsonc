@@ -1,0 +1,23 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "nebula-tap",
+	"main": "src/backend/index.ts",
+	"compatibility_date": "2026-02-12",
+	"compatibility_flags": ["nodejs_compat"],
+	"vars": {
+		"NAME": "Nebula Tap",
+		"ALLOWED_GITHUB_USERS": "artlu99",
+		"ALLOWED_ORIGINS": "https://pei.artlu.xyz,http://localhost:5173"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "NEBULA_KV",
+			"id": "1fba41b01de042eba2dfd2e43d6d915a"
+		}
+	],
+	"assets": {
+		"directory": "./public",
+		"not_found_handling": "single-page-application"
+	},
+	"observability": { "enabled": true }
+}
