@@ -8,8 +8,7 @@
 		"build": "tsc -b && vite build",
 		"deploy": "bun run build && wrangler deploy",
 		"types": "wrangler types",
-		"test": "vitest",
-		"test:run": "vitest run"
+		"test": "vitest run"
 	},
 	"dependencies": {
 		"@hono/zod-validator": "^0.7.6",

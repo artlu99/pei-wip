@@ -76,3 +76,35 @@ export interface KVListKeysResponse {
 	truncated: boolean;
 	count: number;
 }
+
+// Inbox-related types
+
+export interface InboxListSnippet {
+	id: string;
+	sender: string;
+	timestamp: number;
+	title: string;
+	snippet: string;
+	read: boolean;
+	folderIds: string[];
+}
+
+export interface InboxBody {
+	id: string; // Unique identifier (UUID or nanoid)
+	body: string;
+	attachments: string[]; // URLs
+}
+
+export interface InboxFolder {
+	id: string;
+	label: string; // Display name: "Inbox", "Work", "Archive"
+	canonical?: InboxFolderCanonical; // For system folders
+}
+
+type InboxFolderCanonical =
+	| "INBOX"
+	| "SENT"
+	| "DRAFT"
+	| "ARCHIVE"
+	| "TRASH"
+	| "SPAM";
